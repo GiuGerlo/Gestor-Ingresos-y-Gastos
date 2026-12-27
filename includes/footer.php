@@ -5,7 +5,7 @@
             <!-- Logo y nombre de la empresa -->
             <div class="col-md-6">
                 <div class="d-flex align-items-center">
-                    <a href="https://giulianogerlo.vercel.app/" target="_blank" class="logo-link">
+                    <a href="https://giulianogerlo.vercel.app/" target="_blank" rel="noopener" class="logo-link">
                         <img src="<?= $base_path ?>assets/img/logo-ggdev.svg" alt="Logo gg.dev" class="me-3 logo-img" style="height: 40px; width: auto;">
                     </a>
                     <div>
@@ -17,7 +17,7 @@
             <!-- Información de desarrollo -->
             <div class="col-md-6 text-md-end">
                     <small class="text-muted">
-                        Desarrollado por <a href="https://giulianogerlo.vercel.app/" target="_blank" style="text-decoration: none;"><strong>Giuliano Gerlo (gg.dev)</strong></a><br>
+                        Desarrollado por <a href="https://giulianogerlo.vercel.app/" target="_blank" rel="noopener" style="text-decoration: none;"><strong>Giuliano Gerlo (gg.dev)</strong></a><br>
                         © <?= date('Y') ?> Todos los derechos reservados
                     </small>
             </div>
